@@ -1,8 +1,8 @@
 # Mod Downloader от Ozzz
 
-Устанавливайте мои сборки для **Lethal Company** и **Minecraft Java Edition** и обновляйте их перед игрой. Если в сборке изменился один мод, загрузчик скачает только нужные файлы.
+Устанавливайте мои сборки для игр и обновляйте их перед игрой. Если в сборке изменился один мод, загрузчик скачает только нужные файлы.
 
-**[Скачать Mod Downloader для Windows x64](https://github.com/ozzz161/Mod-Downloader/releases/download/build-639334331736997632/ModDownloader.exe)** · Версия 2.1.2 · Один EXE, без установщика и отдельной установки .NET
+**[Скачать Mod Downloader для Windows x64](https://github.com/ozzz161/Mod-Downloader/releases/download/build-639334331736997632/ModDownloader.exe)** · Версия 2.1.2
 
 ![Окно Mod Downloader со сборкой Lethal Company и подключённой проверкой через Steam](lethal-company.png)
 
