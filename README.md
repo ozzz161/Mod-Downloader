@@ -2,7 +2,7 @@
 
 Устанавливайте мои сборки для игр и обновляйте их перед игрой. Если в сборке изменился один мод, загрузчик скачает только нужные файлы.
 
-**[Скачать Mod Downloader для Windows x64](https://github.com/ozzz161/Mod-Downloader/releases/download/build-639339132749780432/ModDownloader.exe)** · Версия 2.1.3
+**[Скачать Mod Downloader для Windows x64](https://github.com/ozzz161/Mod-Downloader/releases/download/build-639339312055992950/ModDownloader.exe)** · Версия 2.2.0
 
 ![Окно Mod Downloader со сборкой Lethal Company и подключённой проверкой через Steam](lethal-company.png)
 
